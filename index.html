@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>França Cell | Assistência técnica especializada e acessórios · São Luís-MA</title>
+<meta name="description" content="Assistência técnica especializada, reparo em placas, iPhones lacrados e seminovos, acessórios. Celulares no boleto em até 18x. Av. Santa Clara, São Luís-MA.">
+<meta name="theme-color" content="#06060a">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:title" content="França Cell | Assistência técnica e acessórios · São Luís-MA">
+<meta property="og:description" content="Assistência técnica especializada, iPhones lacrados e seminovos, acessórios. Celulares no boleto em até 18x.">
+<meta property="og:image" content="https://raw.githubusercontent.com/pauloddev/francacell/main/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/pauloddev/francacell/main/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{--bg:#06060a;--g1:#ffe56b;--g2:#d6a93c;--g3:#9a6f1f;--gold:#e0b341;--line:rgba(224,179,65,.28);--card:#0d0d12;--mut:#9a9aa5;--gg:linear-gradient(180deg,#ffe56b 0%,#d6a93c 55%,#9a6f1f 100%)}
+body{font-family:Inter,system-ui,sans-serif;background:#000;color:#f1f1f1;min-height:100vh;display:flex;justify-content:center}
+.app{width:100%;max-width:460px;min-height:100vh;overflow:hidden;position:relative;padding:0 20px;background:
+ radial-gradient(120% 60% at 50% 0%,rgba(224,179,65,.16),transparent 62%),
+ linear-gradient(rgba(224,179,65,.05) 1px,transparent 1px) 0 0/30px 30px,
+ linear-gradient(90deg,rgba(224,179,65,.05) 1px,transparent 1px) 0 0/30px 30px,var(--bg)}
+/* fundo tech */
+.app:before{content:'';position:fixed;top:0;bottom:0;left:50%;width:min(100%,460px);transform:translateX(-50%);background:url(assets/bg.jpg) center/cover no-repeat;opacity:.6;pointer-events:none;z-index:0}
+.app>*{position:relative;z-index:1}
+svg.i{width:1em;height:1em;fill:currentColor;display:inline-block;vertical-align:-.125em}
+svg.s{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;display:inline-block;vertical-align:-.125em}
+a{color:inherit;text-decoration:none}
+.rj{font-family:Rajdhani,sans-serif;font-weight:700;text-transform:uppercase}
+.mo{font-family:'Share Tech Mono',monospace}
+.gt{background:var(--gg);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* hero */
+.top{text-align:center;padding:22px 0 0}
+.on{display:inline-flex;align-items:center;gap:8px;font-size:.68rem;letter-spacing:.16em;color:var(--gold);text-transform:uppercase}
+.on:before{content:"";width:7px;height:7px;border-radius:50%;background:#35e07a;box-shadow:0 0 0 0 rgba(53,224,122,.7);animation:pl 1.8s infinite}
+@keyframes pl{70%{box-shadow:0 0 0 8px rgba(53,224,122,0)}100%{box-shadow:0 0 0 0 rgba(53,224,122,0)}}
+.top .lg{display:block;width:74%;height:auto;margin:6px auto 0;filter:drop-shadow(0 0 24px rgba(224,179,65,.25))}
+.top h1{margin-top:6px;line-height:.95;font-size:2.7rem;letter-spacing:.01em}
+.top h1 span{display:block;font-size:1.35rem;letter-spacing:.2em;color:#fff;margin-bottom:4px}
+.tg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+.tg b{font-family:'Share Tech Mono',monospace;font-weight:400;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;padding:9px 4px;border:1px solid var(--line);background:rgba(13,13,18,.8);color:#e9d7a0;line-height:1.25;display:flex;align-items:center;justify-content:center;text-align:center}
+
+/* boleto */
+.bol{position:relative;margin-top:16px;padding:16px 18px;background:var(--gg);color:#0b0b0e;display:flex;align-items:center;justify-content:space-between;gap:12px;clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px);text-align:left}
+.bol small{display:block;font-family:'Share Tech Mono',monospace;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;font-weight:400}
+.bol strong{display:block;font-family:Rajdhani,sans-serif;font-size:1.45rem;line-height:1.05;text-transform:uppercase;margin-top:2px}
+.bol em{font-style:normal;font-family:Rajdhani,sans-serif;font-weight:700;font-size:3.4rem;line-height:.9;letter-spacing:-.02em}
+.bol em sup{font-size:1.4rem;vertical-align:top}
+
+/* botões */
+.wab,.sq,.bt,.tile,.chip{transition:transform .2s ease,background .2s ease,color .2s ease,border-color .2s ease,box-shadow .2s ease}
+.wab{display:flex;align-items:center;justify-content:center;gap:11px;width:100%;margin-top:14px;padding:18px 14px;background:var(--gg);color:#0b0b0e;border:2px solid var(--g2);font-family:Rajdhani,sans-serif;font-weight:700;font-size:1.25rem;letter-spacing:.06em;text-transform:uppercase;box-shadow:0 0 28px rgba(224,179,65,.3);animation:gw 2.6s ease-in-out infinite}
+.wab svg{font-size:1.5em}
+@keyframes gw{50%{box-shadow:0 0 44px rgba(224,179,65,.55)}}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.sq{display:flex;align-items:center;justify-content:center;gap:8px;padding:14px 4px;background:var(--card);border:1px solid var(--line);font-weight:600;font-size:.85rem}
+.sq svg{font-size:1.2rem;color:var(--gold)}
+.rate{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:10px;padding:12px;border:1px solid var(--line);background:rgba(13,13,18,.8);font-size:.85rem;font-weight:600}
+.rate i{font-style:normal;color:#ffd24a;letter-spacing:.12em;font-size:1rem}
+.wab:active,.sq:active,.bt:active,.tile:active,.chip:active,.rate:active{transform:scale(.97)}
+@media(hover:hover){
+ .wab:hover,.sq:hover,.bt:hover,.tile:hover,.chip:hover{transform:scale(1.05)}
+ .wab:hover{background:#000;color:var(--g1);border-color:var(--g2)}
+ .sq:hover,.bt:hover,.chip:hover{background:var(--gg);color:#0b0b0e;border-color:var(--g2)}
+ .sq:hover svg,.bt:hover svg,.chip:hover svg{color:#0b0b0e}
+ .tile:hover{background:var(--gg);color:#0b0b0e;border-color:var(--g2)}
+ .tile:hover svg,.tile:hover b,.tile:hover p{color:#0b0b0e;-webkit-text-fill-color:#0b0b0e}
+}
+
+/* seções */
+section{padding-top:48px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+.hd{display:flex;align-items:baseline;gap:10px;margin-bottom:6px}
+.hd span{font-family:'Share Tech Mono',monospace;color:var(--gold);font-size:.8rem}
+.hd h2{font-size:1.65rem;line-height:1;letter-spacing:.02em}
+.sub{color:var(--mut);font-size:.9rem;margin-bottom:16px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{position:relative;display:flex;flex-direction:column;gap:8px;padding:16px 14px 14px;min-height:164px;background:var(--card);border:1px solid var(--line)}
+.tile:before,.tile:after{content:"";position:absolute;width:12px;height:12px;border:2px solid var(--gold)}
+.tile:before{top:-1px;left:-1px;border-right:0;border-bottom:0}
+.tile:after{bottom:-1px;right:-1px;border-left:0;border-top:0}
+.tile svg{font-size:2rem;color:var(--gold)}
+.tile b{font-family:Rajdhani,sans-serif;text-transform:uppercase;font-size:1.12rem;line-height:1.05;letter-spacing:.02em}
+.tile p{font-size:.78rem;line-height:1.35;color:var(--mut)}
+.lz{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.chip{display:flex;align-items:center;gap:10px;padding:14px 12px;background:var(--card);border:1px solid var(--line);font-weight:600;font-size:.9rem}
+.chip svg{font-size:1.4rem;color:var(--gold);flex:none}
+.slg{margin-top:12px;text-align:center;font-family:Rajdhani,sans-serif;font-weight:700;font-style:italic;font-size:1.25rem;text-transform:uppercase;letter-spacing:.04em}
+
+
+/* carrossel clientes */
+.car{position:relative;margin:0 -20px}
+.trk{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px calc(50% - 120px) 18px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.trk::-webkit-scrollbar{display:none}
+.ph{flex:none;width:240px;aspect-ratio:4/5;scroll-snap-align:center;position:relative;border:1px solid var(--gold);background:#000;cursor:pointer;transform:scale(var(--sc,1));filter:blur(var(--bl,0px));opacity:var(--op,1);transition:transform .12s linear,filter .12s linear,opacity .12s linear;box-shadow:0 0 0 0 transparent}
+.ph.cur{box-shadow:0 10px 40px rgba(224,179,65,.28)}
+.ph img{display:block;width:100%;height:100%;object-fit:cover}
+.ar{position:absolute;top:50%;margin-top:-26px;width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#000;color:var(--gold);border:2px solid var(--gold);font-size:1.3rem;cursor:pointer;z-index:3;transition:transform .2s ease,background .2s ease,color .2s ease,opacity .2s ease}
+.ar.l{left:10px}.ar.r{right:10px}
+.ar svg{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.ar[disabled]{opacity:.25;pointer-events:none}
+.ar:active{transform:scale(.94)}
+@media(hover:hover){.ar:hover{transform:scale(1.05);background:var(--gg);color:#0b0b0e}}
+.cnt{text-align:center;font-family:'Share Tech Mono',monospace;font-size:.8rem;color:var(--gold);letter-spacing:.14em;margin-top:2px}
+
+/* horário */
+.hb{padding:16px 18px;background:var(--card);border:1px solid var(--line)}
+.hr{display:flex;justify-content:space-between;padding:11px 2px;border-bottom:1px dashed rgba(224,179,65,.2);font-size:.92rem;color:#b5b5bd}
+.hr:last-of-type{border:0}
+.hr span:last-child{font-family:'Share Tech Mono',monospace;color:#e8e8ee}
+.hr.today{color:#fff;font-weight:700}
+.hr.today span:first-child:after{content:" · hoje";color:var(--gold)}
+.hr.cl span:last-child{color:#ff8b8b}
+.st{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-family:'Share Tech Mono',monospace;font-size:.76rem;letter-spacing:.04em;padding:8px 14px;background:#000;color:var(--mut);border:1px solid var(--line)}
+.st:before{content:"";width:8px;height:8px;border-radius:50%;background:#777}
+.st.on2{color:#35e07a;border-color:rgba(53,224,122,.4)}.st.on2:before{background:#35e07a;animation:pl 1.8s infinite}
+
+/* local */
+.loja{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border:1px solid var(--gold)}
+.ad{margin-top:12px;padding:18px;background:var(--card);border:1px solid var(--line)}
+.ad p{font-weight:600;line-height:1.5;display:flex;gap:12px;font-size:.98rem}
+.ad p svg{flex:none;font-size:1.5rem;color:var(--gold);margin-top:1px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.bt{display:flex;align-items:center;justify-content:center;gap:8px;padding:14px 8px;background:#000;border:1px solid var(--gold);font-weight:600;font-size:.92rem}
+.bt svg{color:var(--gold);font-size:1.2rem}
+footer{margin-top:44px;padding:22px 0 32px;text-align:center;font-size:.82rem;color:var(--mut);border-top:1px solid var(--line)}
+footer b a{color:#ff8a1f;font-weight:800}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="s-wa" viewBox="0 0 24 24"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.38A9.9 9.9 0 1 0 12.04 2zm5.8 14.15c-.25.7-1.45 1.33-2 1.4-.52.07-1.17.1-1.88-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.9-4.27-5.05-4.47-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.52.25.6.85 2.07.92 2.22.08.15.13.32.03.52-.1.2-.15.32-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.35.07.12.07.72-.18 1.42z"/></symbol>
+<symbol id="s-ig" viewBox="0 0 24 24"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.3-3.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></symbol>
+<symbol id="s-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7zm0 4.5A2.5 2.5 0 1 0 12 11.5 2.5 2.5 0 0 0 12 6.5z"/></symbol>
+<symbol id="s-waze" viewBox="0 0 24 24"><path d="M12 3C7.600 3 4 6.200 4 10.300c0 1.400.4 2.600 1 3.700-.1 1-.7 1.800-1.500 2.300 1.200.3 2.500 0 3.500-.6 1.400.7 3 1 4.500 1 4.400 0 8-3.200 8-7.400C20 6.200 16.400 3 12 3z" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linejoin="round"/><circle cx="9.300" cy="9.800" r="1.050"/><circle cx="14.700" cy="9.800" r="1.050"/><path d="M8.900 12.700c1.800 1.900 4.400 1.900 6.200 0" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round"/><circle cx="8.300" cy="19" r="1.900" fill="#000" stroke="currentColor" stroke-width="1.600"/><circle cx="15.700" cy="19" r="1.900" fill="#000" stroke="currentColor" stroke-width="1.600"/></symbol>
+<symbol id="k-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.500"/><path d="M10 5h4M10.500 19h3"/></symbol>
+<symbol id="k-tool" viewBox="0 0 24 24"><path d="M14.500 6.500a4.500 4.500 0 0 0 5.800 5.600L11 21.400a2.100 2.100 0 0 1-3-3l9.300-9.300a4.500 4.500 0 0 0-2.800-2.600zM16 4l-2.500 2.500L16 9l2.500-2.500"/></symbol>
+<symbol id="k-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4M10 10h4v4h-4z"/></symbol>
+<symbol id="k-head" viewBox="0 0 24 24"><path d="M4 15v-3a8 8 0 0 1 16 0v3M4 15h3v5H5a1 1 0 0 1-1-1zm16 0h-3v5h2a1 1 0 0 0 1-1z"/></symbol>
+<symbol id="k-bottle" viewBox="0 0 24 24"><path d="M9 2h6v3l1.500 2v13a2 2 0 0 1-2 2h-5a2 2 0 0 1-2-2V7L9 5zM8 11h8"/></symbol>
+<symbol id="k-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M16 7l3 3M14 9l2 2"/></symbol>
+<symbol id="k-pen" viewBox="0 0 24 24"><path d="m4 20 1-4L16 5l3 3L8 19zM14 7l3 3"/></symbol>
+<symbol id="k-apple" viewBox="0 0 24 24"><path d="M12 7c-1.500-1.300-4-1.600-5.500 0C4.500 9 5 13 7 16c1 1.500 2 3 3.500 3 .8 0 1.100-.5 1.500-.5s.7.500 1.500.5c1.500 0 2.500-1.500 3.500-3 .5-.8.800-1.500 1-2.200M12 7c0-2 1-3.500 3-4M12 7c1.500-1.300 3.500-1.600 5 0"/></symbol>
+<symbol id="k-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.500 2.500M15.500 15.500 18 18M18 6l-2.500 2.500M8.500 15.500 6 18"/></symbol>
+</defs></svg>
+
+<main class="app">
+  <header class="top">
+    <span class="on mo">Online · São Luís - MA</span>
+    <img class="lg" src="assets/logo.png" alt="França Cell - Assistência técnica e acessórios" width="1000" height="700">
+    <h1 class="rj"><span>Assistência técnica</span><i class="gt" style="font-style:normal">Especializada</i></h1>
+    <div class="tg">
+      <b>iPhone<br>lacrados</b><b>iPhone<br>seminovos</b><b>Venda de<br>acessórios</b>
+    </div>
+    <div class="bol">
+      <div><small>Celulares no boleto</small><strong>Parcele em<br>até 18 vezes</strong></div>
+      <em>18<sup>x</sup></em>
+    </div>
+    <a class="wab" id="wab" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#s-wa"/></svg>Chamar no WhatsApp</a>
+    <div class="g3">
+      <a class="sq" href="https://www.instagram.com/_franca_cell/" target="_blank" rel="noopener"><svg class="i"><use href="#s-ig"/></svg>Insta</a>
+      <a class="sq gm" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#s-pin"/></svg>Maps</a>
+      <a class="sq wz" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#s-waze"/></svg>Waze</a>
+    </div>
+    <a class="rate" id="rate" href="#" target="_blank" rel="noopener"><i>★★★★★</i>5 estrelas no Google</a>
+  </header>
+
+  <section class="rv">
+    <div class="hd"><span>01</span><h2 class="rj gt">O que fazemos</h2></div>
+    <p class="sub">Toque e fale direto com a gente.</p>
+    <div class="tiles" id="tiles"></div>
+  </section>
+
+  <section class="rv">
+    <div class="hd"><span>02</span><h2 class="rj gt">Personalizamos a laser</h2></div>
+    <p class="sub">Sua marca ou seu nome gravado com precisão.</p>
+    <div class="lz" id="lz"></div>
+    <p class="slg gt">Seu estilo, do seu jeito!</p>
+  </section>
+
+  <section class="rv">
+    <div class="hd"><span>03</span><h2 class="rj gt">Clientes satisfeitos</h2></div>
+    <p class="sub">Quem compra na França Cell sai sorrindo.</p>
+    <div class="car">
+      <button class="ar l" id="pv" aria-label="Foto anterior"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+      <div class="trk" id="trk"></div>
+      <button class="ar r" id="nx" aria-label="Próxima foto"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+    </div>
+    <p class="cnt" id="cnt"></p>
+  </section>
+
+  <section class="rv">
+    <div class="hd"><span>04</span><h2 class="rj gt">Horário</h2></div>
+    <p class="sub">Venha nos visitar.</p>
+    <div class="hb"><div id="hrs"></div><div style="text-align:center"><span class="st" id="st">Verificando…</span></div></div>
+  </section>
+
+  <section class="rv">
+    <div class="hd"><span>05</span><h2 class="rj gt">Onde estamos</h2></div>
+    <p class="sub">Loja de fachada amarela, no bairro Santa Clara.</p>
+    <img class="loja" src="assets/loja.jpg" alt="Fachada da França Cell" width="800" height="999" loading="lazy">
+    <div class="ad">
+      <p><svg class="i"><use href="#s-pin"/></svg><span>Av. Santa Clara, 1146-1178<br>Santa Clara, São Luís - MA<br>CEP 65058-544</span></p>
+      <div class="g2">
+        <a class="bt gm" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#s-pin"/></svg>Google Maps</a>
+        <a class="bt wz" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#s-waze"/></svg>Waze</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>© França Cell · Assistência técnica e acessórios<br>
+    <b><a href="https://wa.me/5513996884284" target="_blank" rel="noopener">Página criada por Logotop Design</a></b>
+  </footer>
+</main>
+
+<script>
+(function(){
+  var NUM='5598992286161';
+  function wa(t){return 'https://wa.me/'+NUM+'?text='+encodeURIComponent(t)}
+  var P='Olá! Vim pela linkpage da França Cell e ';
+  document.getElementById('wab').href=wa(P+'gostaria de mais informações.');
+  var addr='Av. Santa Clara, 1146-1178 - Santa Clara, São Luís - MA, 65058-544';
+  var gm='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('França Cell '+addr);
+  var wz='https://waze.com/ul?q='+encodeURIComponent(addr)+'&navigate=yes';
+  [].forEach.call(document.querySelectorAll('.gm'),function(a){a.href=gm});
+  [].forEach.call(document.querySelectorAll('.wz'),function(a){a.href=wz});
+  document.getElementById('rate').href='https://www.google.com/search?q='+encodeURIComponent('França Cell assistência técnica São Luís MA');
+
+  var T=[['k-tool','Assistência técnica especializada','Diagnóstico e reparo com qualidade e confiança.','quero uma assistência técnica no meu celular.'],
+   ['k-chip','Reparo em placas','Defeitos que outras lojas não resolvem.','preciso de reparo em placa.'],
+   ['k-apple','iPhone lacrados e seminovos','Aparelhos novos e usados, com procedência.','quero ver os iPhones lacrados e seminovos.'],
+   ['k-head','Acessórios e películas','Capas, fones, carregadores, cabos e muito mais.','quero ver os acessórios e as películas.']];
+  document.getElementById('tiles').innerHTML=T.map(function(t){
+    return '<a class="tile" href="'+wa(P+t[3])+'" target="_blank" rel="noopener"><svg class="s"><use href="#'+t[0]+'"/></svg><b>'+t[1]+'</b><p>'+t[2]+'</p></a>'}).join('');
+  var L=[['k-bottle','Garrafas'],['k-key','Chaveiros'],['k-pen','Canetas'],['k-phone','Capas']];
+  document.getElementById('lz').innerHTML=L.map(function(l){
+    return '<a class="chip" href="'+wa(P+'quero personalizar '+l[1].toLowerCase()+' a laser.')+'" target="_blank" rel="noopener"><svg class="s"><use href="#'+l[0]+'"/></svg>'+l[1]+'</a>'}).join('');
+
+  // horário (Maranhão = UTC-3)
+  var N=['domingo','segunda-feira','terça-feira','quarta-feira','quinta-feira','sexta-feira','sábado'];
+  var H=[[480,780],[480,1140],[480,1140],[480,1140],[480,1140],[480,1140],[480,1140]];
+  var now=new Date(Date.now()-3*3600e3),day=now.getUTCDay(),min=now.getUTCHours()*60+now.getUTCMinutes();
+  function f(m){var h=Math.floor(m/60),mm=m%60;return (h<10?'0':'')+h+':'+(mm<10?'0':'')+mm}
+  var html='';
+  [1,2,3,4,5,6,0].forEach(function(d){var r=H[d];html+='<div class="hr'+(d===day?' today':'')+(r?'':' cl')+'"><span>'+N[d]+'</span><span>'+(r?f(r[0])+' - '+f(r[1]):'Fechado')+'</span></div>'});
+  document.getElementById('hrs').innerHTML=html;
+  var st=document.getElementById('st'),t=H[day];
+  if(t&&min>=t[0]&&min<t[1]){st.className='st on2';st.textContent='Aberto agora · fecha às '+f(t[1])}
+  else{var o=null;for(var i=0;i<7;i++){var d2=(day+i)%7,r2=H[d2];if(r2&&(i>0||min<r2[0])){o={i:i,d:d2,r:r2};break}}
+    st.className='st';st.textContent=o?('Fechado · abre '+(o.i===0?'hoje':o.i===1?'amanhã':N[o.d])+' às '+f(o.r[0])):'Fechado'}
+
+
+  // carrossel de clientes
+  var trk=document.getElementById('trk'),n=10,ph=[];
+  for(var k=0;k<n;k++){var d=document.createElement('div');d.className='ph';d.innerHTML='<img src="assets/cli-'+k+'.jpg" alt="Cliente satisfeito da França Cell" width="800" height="1000"'+(k>2?' loading="lazy"':'')+'>';trk.appendChild(d);ph.push(d)}
+  var pv=document.getElementById('pv'),nx=document.getElementById('nx'),cnt=document.getElementById('cnt'),cur=0;
+  function upd(){
+    var r=trk.getBoundingClientRect(),c=r.left+r.width/2,best=1e9;
+    ph.forEach(function(p,i){var b=p.getBoundingClientRect(),d=Math.abs(b.left+b.width/2-c),t=Math.min(1,d/254);
+      p.style.setProperty('--sc',(1.04-t*.22).toFixed(3));p.style.setProperty('--bl',(t*3).toFixed(2)+'px');p.style.setProperty('--op',(1-t*.5).toFixed(2));
+      if(d<best){best=d;cur=i}});
+    ph.forEach(function(p,i){p.classList.toggle('cur',i===cur)});
+    pv.disabled=cur===0;nx.disabled=cur===n-1;cnt.textContent=(cur+1)+' / '+n}
+  function go(i){i=Math.max(0,Math.min(n-1,i));var p=ph[i];trk.scrollTo({left:p.offsetLeft-(trk.clientWidth-p.offsetWidth)/2,behavior:'smooth'})}
+  pv.onclick=function(){go(cur-1)};nx.onclick=function(){go(cur+1)};
+  ph.forEach(function(p,i){p.onclick=function(){go(i)}});
+  var tk;trk.addEventListener('scroll',function(){if(!tk)tk=requestAnimationFrame(function(){tk=0;upd()})},{passive:true});
+  window.addEventListener('resize',upd);upd();setTimeout(upd,300);
+
+  var rv=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});[].forEach.call(rv,function(e){io.observe(e)})}
+  else{[].forEach.call(rv,function(e){e.classList.add('in')})}
+})();
+</script>
+</body>
+</html>
