@@ -31,7 +31,7 @@ body{font-family:Inter,system-ui,sans-serif;background:#000;color:#f1f1f1;min-he
  linear-gradient(rgba(224,179,65,.05) 1px,transparent 1px) 0 0/30px 30px,
  linear-gradient(90deg,rgba(224,179,65,.05) 1px,transparent 1px) 0 0/30px 30px,var(--bg)}
 /* fundo tech */
-.app:before{content:'';position:fixed;top:0;bottom:0;left:50%;width:min(100%,460px);transform:translateX(-50%);background:url(assets/bg.jpg) center/cover no-repeat;opacity:.6;pointer-events:none;z-index:0}
+.app:before{content:'';position:fixed;top:0;bottom:0;left:50%;width:min(100%,460px);transform:translateX(-50%);background:url(assets/bg.jpg) center/cover no-repeat;opacity:.3;pointer-events:none;z-index:0}
 .app>*{position:relative;z-index:1}
 svg.i{width:1em;height:1em;fill:currentColor;display:inline-block;vertical-align:-.125em}
 svg.s{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;display:inline-block;vertical-align:-.125em}
@@ -100,6 +100,10 @@ section{padding-top:48px}
 .slg{margin-top:12px;text-align:center;font-family:Rajdhani,sans-serif;font-weight:700;font-style:italic;font-size:1.25rem;text-transform:uppercase;letter-spacing:.04em}
 
 
+.at{position:relative;width:240px;max-width:100%;aspect-ratio:4/5;margin:14px auto 0;border:1px solid var(--gold);box-shadow:0 10px 40px rgba(224,179,65,.22)}
+.at img{display:block;width:100%;height:100%;object-fit:cover}
+.aq{text-align:center;margin-top:16px;font-family:Rajdhani,sans-serif;font-weight:700;text-transform:uppercase;font-size:1.25rem;line-height:1.25;letter-spacing:.03em}
+.as{text-align:center;color:var(--mut);font-size:.92rem;margin-top:6px}
 /* carrossel clientes */
 .car{position:relative;margin:0 -20px}
 .trk{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px calc(50% - 120px) 18px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
@@ -192,7 +196,14 @@ footer b a{color:#ff8a1f;font-weight:800}
   </section>
 
   <section class="rv">
-    <div class="hd"><span>03</span><h2 class="rj gt">Clientes satisfeitos</h2></div>
+    <div class="hd"><span>03</span><h2 class="rj gt">Atendimento</h2></div>
+    <div class="at"><img src="assets/atendimento.jpg" alt="Atendimento na França Cell" width="480" height="600" loading="lazy"></div>
+    <p class="aq gt">Atendimento de excelência, do balcão ao pós-venda</p>
+    <p class="as">Aqui você é ouvido, bem orientado e sai com a solução certa.</p>
+  </section>
+
+  <section class="rv">
+    <div class="hd"><span>04</span><h2 class="rj gt">Clientes satisfeitos</h2></div>
     <p class="sub">Quem compra na França Cell sai sorrindo.</p>
     <div class="car">
       <button class="ar l" id="pv" aria-label="Foto anterior"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
@@ -203,13 +214,13 @@ footer b a{color:#ff8a1f;font-weight:800}
   </section>
 
   <section class="rv">
-    <div class="hd"><span>04</span><h2 class="rj gt">Horário</h2></div>
+    <div class="hd"><span>05</span><h2 class="rj gt">Horário</h2></div>
     <p class="sub">Venha nos visitar.</p>
     <div class="hb"><div id="hrs"></div><div style="text-align:center"><span class="st" id="st">Verificando…</span></div></div>
   </section>
 
   <section class="rv">
-    <div class="hd"><span>05</span><h2 class="rj gt">Onde estamos</h2></div>
+    <div class="hd"><span>06</span><h2 class="rj gt">Onde estamos</h2></div>
     <p class="sub">Loja de fachada amarela, no bairro Santa Clara.</p>
     <img class="loja" src="assets/loja.jpg" alt="Fachada da França Cell" width="800" height="999" loading="lazy">
     <div class="ad">
@@ -264,8 +275,8 @@ footer b a{color:#ff8a1f;font-weight:800}
 
 
   // carrossel de clientes
-  var trk=document.getElementById('trk'),n=10,ph=[];
-  for(var k=0;k<n;k++){var d=document.createElement('div');d.className='ph';d.innerHTML='<img src="assets/cli-'+k+'.jpg" alt="Cliente satisfeito da França Cell" width="800" height="1000"'+(k>2?' loading="lazy"':'')+'>';trk.appendChild(d);ph.push(d)}
+  var trk=document.getElementById('trk'),n=9,ph=[];
+  for(var k=1;k<=n;k++){var d=document.createElement('div');d.className='ph';d.innerHTML='<img src="assets/cli-'+k+'.jpg" alt="Cliente satisfeito da França Cell" width="800" height="1000"'+(k>2?' loading="lazy"':'')+'>';trk.appendChild(d);ph.push(d)}
   var pv=document.getElementById('pv'),nx=document.getElementById('nx'),cnt=document.getElementById('cnt'),cur=0;
   function upd(){
     var r=trk.getBoundingClientRect(),c=r.left+r.width/2,best=1e9;
